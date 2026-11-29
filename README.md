@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Archived. This project has moved to [agentsec-core](https://github.com/agentic-suite/agentsec-core)** (import tag `import/ai-tierforge`). This repository is archived and no longer maintained.
+
 # ai-tierforge
 
 Route LLM calls to the right model. Track what each task actually costs. Catch when your "cheap" tier isn't saving you money.
